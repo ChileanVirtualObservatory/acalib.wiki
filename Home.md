@@ -6,4 +6,7 @@ ACALib is a software package that implements several algorithms and tools for an
 
 The library is divided into 4 modules. The **CORE** module has the main classes that represent and manipulate astronomical data. The **IO** module provides the workspace abstraction, read/write routines, VO communication interfaces, widgets and tools for 3D visualization of spectroscopic cubes, etc. The **SYNTHETIC** module generates synthetic data (spectral lines, flux distributions, meta-data, etc). The **PROCESS** module contains the algorithms developed by ChiVO so far. 
 
+## Resources
+
+- [[List of Features|featureList]]
 
